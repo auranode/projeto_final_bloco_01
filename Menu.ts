@@ -1,4 +1,5 @@
 import readlinesync = require("readline-sync");
+import { Conta } from './src/model/Conta'
 
 export function main() {
 
